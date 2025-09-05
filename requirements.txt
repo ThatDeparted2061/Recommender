@@ -1,0 +1,31 @@
+# Core ML
+torch==2.2.1
+numpy==1.26.4
+pandas==2.2.1
+scikit-learn==1.4.1.post1
+xgboost==2.0.3
+faiss-cpu==1.8.0
+
+# Distributed feature engineering
+pyspark==3.5.1
+
+# Experiment tracking & registry
+mlflow==2.11.3
+
+# Serving
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+pydantic==2.6.4
+pydantic-settings==2.2.1
+
+# Monitoring & drift
+evidently==0.4.19
+prometheus-client==0.20.0
+prometheus-fastapi-instrumentator==7.0.0
+
+# Utilities
+pyyaml==6.0.1
+typer==0.12.0
+rich==13.7.1
+tqdm==4.66.2
+requests==2.31.0
