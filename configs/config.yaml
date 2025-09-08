@@ -1,0 +1,24 @@
+# Global pipeline configuration
+seed: 42
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  features_dir: data/features
+  artifacts_dir: artifacts
+  index_path: artifacts/retrieval.faiss
+  item_map_path: artifacts/item_ids.npy
+
+data:
+  dataset: ml-25m
+  url: https://files.grouplens.org/datasets/movielens/ml-25m.zip
+  min_user_interactions: 5
+  min_item_interactions: 5
+  rating_threshold: 4.0          # implicit-positive cutoff
+  test_holdout_days: 30          # temporal split
+
+mlflow:
+  tracking_uri: http://localhost:5000
+  experiment: movielens-recsys
+  registered_retrieval_model: two_tower_retrieval
+  registered_ranker_model: xgb_ranker

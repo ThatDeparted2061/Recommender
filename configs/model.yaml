@@ -1,0 +1,30 @@
+# Model hyperparameters
+two_tower:
+  embedding_dim: 64
+  user_hidden: [256, 128]
+  item_hidden: [256, 128]
+  dropout: 0.1
+  temperature: 0.07          # InfoNCE temperature
+  num_negatives: 4
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  batch_size: 4096
+  epochs: 15
+  eval_k: [10, 20, 50]
+
+ranker:
+  objective: rank:pairwise
+  eval_metric: ndcg@10
+  max_depth: 8
+  eta: 0.1
+  subsample: 0.8
+  colsample_bytree: 0.8
+  num_boost_round: 400
+  early_stopping_rounds: 30
+  candidates_per_user: 200      # retrieved candidates fed to the ranker
+
+retrieval:
+  index_type: IVFFlat
+  nlist: 4096
+  nprobe: 64
+  top_k: 200
