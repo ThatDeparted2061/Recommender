@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: recsys-config
+  namespace: recsys
+data:
+  RECSYS_LOG_LEVEL: "INFO"
+  MLFLOW_TRACKING_URI: "http://mlflow.recsys.svc.cluster.local:5000"
+  RECSYS_CONFIG_DIR: "/app/configs"
