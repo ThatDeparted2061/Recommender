@@ -51,3 +51,5 @@ derby.log
 # Secrets
 .env
 *.pem
+
+.serena/
